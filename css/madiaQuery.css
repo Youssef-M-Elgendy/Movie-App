@@ -1,0 +1,159 @@
+@media screen and (min-width: 640px) {
+  .sm-100 {
+    width: 100%;
+  }
+  .sm-50 {
+    width: 50%;
+  }
+  .sm-33 {
+    width: 33.3333%;
+  }
+  .sm-25 {
+    width: 25%;
+  }
+  .ContactUs-social-card {
+    width: 100%;
+  }
+  .ContactUs-social-card article h4 {
+    color: #7d7d7d;
+    font-size: 18px;
+    margin: 15px 0 7px 0;
+    font-weight: 700;
+    text-align: center;
+  }
+  .ContactUs-social-card article p {
+    color: #212529;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+  }
+  .ContactUs-social-card article p span {
+    color: #212529;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+  }
+}
+@media screen and (min-width: 768px) {
+  .md-100 {
+    width: 100%;
+  }
+
+  .md-50 {
+    width: 50%;
+  }
+  .md-45 {
+    width: 45%;
+  }
+  .md-33 {
+    width: 33.3333%;
+  }
+  .md-25 {
+    width: 25%;
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+  }
+  .nav-links {
+    flex-direction: row;
+  }
+  nav span {
+    display: flex;
+    align-items: center;
+  }
+
+  header {
+    padding-top: 70px;
+    padding-bottom: 20px;
+  }
+  .text-email-flex {
+    /* background-color: black; */
+    flex-wrap: wrap;
+  }
+  .contact-form input.text {
+    width: 45%;
+  }
+  .contact-form input.email {
+    width: 45%;
+  }
+  .contact-form button {
+    width: 25%;
+  }
+  .footer-1 {
+    order: 1;
+  }
+  .footer-2 {
+    order: 3;
+    width: 100%;
+  }
+  .footer-3 {
+    order: 2;
+  }
+  .gallery-cou3 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 25px 25px;
+    justify-content: space-evenly;
+  }
+  .gallery-img.one {
+    order: 3;
+  }
+  .gallery-img.two {
+    order: 1;
+  }
+  .gallery-img.three {
+    order: 2;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media screen and (min-width: 1080px) {
+  .lg-100 {
+    width: 100%;
+  }
+  .lg-50 {
+    width: 50%;
+  }
+  .lg-33 {
+    width: 33%;
+  }
+  .lg-30 {
+    width: 30%;
+  }
+  .lg-25 {
+    width: 25%;
+  }
+  .header {
+    padding: 50px;
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  article.header-text {
+    position: absolute;
+    left: 10%;
+    text-align: left;
+  }
+  .header-links {
+    justify-content: flex-start;
+  }
+  .footer-1 {
+    order: 1;
+  }
+  .footer-2 {
+    order: 2;
+    width: 45%;
+  }
+  .footer-3 {
+    order: 3;
+  }
+  .gallery-cou3 {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 25px 25px;
+  }
+
+}

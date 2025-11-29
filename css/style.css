@@ -1,0 +1,220 @@
+body{
+    background: #0c0c0c;
+    z-index: -5;
+}
+/*^ nav */
+.z-index{
+    z-index: 999;       
+}
+.nav .right-nav{
+    background:#F8F6F6;
+    width: 60px;
+}
+.nav .right-nav i{
+    cursor: pointer;
+}
+.nav .left-nav{
+    width: 250px;
+    background: #0c0c0c;
+}
+.navMove{
+    transform: translatex(-252px) ;
+}
+.navMoveTime{
+    transition:all 1s;
+}
+.nav .left-nav ul li:hover{
+    color: red;
+    transition: 1s;
+    cursor: pointer;
+}
+.nav .left-nav ul li a{
+    color: white;
+}
+.nav .left-nav ul li a:hover{
+    color: red;
+    transition: 1s;
+    cursor: pointer;
+}
+
+/*^search */
+
+.form-control::placeholder {
+    color: #4e4d4d; 
+}
+.form-control:focus {
+    border-color: white;
+    box-shadow: none;
+}
+
+/*^ Movie*/
+
+.main .item .img {
+    height: 450px;
+}
+
+.layer p{
+    display: -webkit-box;
+    -webkit-line-clamp: 8;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-clamp: 8;
+}
+
+.movie-card .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.movie-card .layer {
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.movie-card:hover .layer {
+    opacity: 1;
+}
+
+.movie-card:hover .img img {
+    transform: scale(1.15) rotate(5deg);
+    filter: blur(2px);
+}
+
+.layer:hover{
+    transform: translateX(0px);
+
+}
+.layer h2 {
+    transform: translateY(-50px);
+    transition: transform 0.5s ease;
+}
+.movie-card:hover .layer h2 {
+    transform: translateY(0);
+}
+
+.layer p {
+    display: -webkit-box;
+    -webkit-line-clamp: 8;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-clamp: 8;
+}
+
+.movie-card:hover .layer p {
+    animation: shake 1.5s ease 1 forwards;
+}
+
+@keyframes shake {
+    0%   { transform: rotateX(0deg); }
+    10%  { transform: rotateX(-35deg); }
+    20%  { transform: rotateX(35deg); }
+    30%  { transform: rotateX(-15deg); }
+    40%  { transform: rotateX(15deg); }
+    50%  { transform: rotateX(-10deg); }
+    60%  { transform: rotateX(10deg); }
+    70%  { transform: rotateX(-5deg); }
+    80%  { transform: rotateX(5eg); }
+    90%  { transform: rotateX(-2deg); }
+    100% { transform: rotateX(0deg); }
+}
+
+.layer .bottom-info {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.5s ease;
+}
+
+.movie-card:hover .layer .bottom-info {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.layer .rating {
+    width: 40px;
+    height: 40px;
+    border: 2px solid red;
+    border-radius: 50%;
+}
+
+/*^ loading  */
+
+.loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0c0c0c;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 1s ease;
+}
+
+.loading-screen.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/*^ contact  */
+#contact .form-control{
+    box-shadow: none;
+    background-color: transparent;
+    transition: all 0.5s;
+
+}
+#contact .form-control::placeholder{
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-group .error {
+    background: transparent;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transform-origin: left top;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    transform: translateY(-6px);
+}
+
+.form-group .error.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.form-group .form-control.invalid {
+    border-bottom: 2px solid #ff3b3b ;
+}
+.form-group .form-control.valid {
+    border-bottom: 2px solid rgb(255, 255, 255) ;
+}
+
+#contact button {
+    transition: background-color 0.2s ease, transform 0.25s ease;
+    position: relative;
+    background:#000000;
+    color: white;
+
+}
+#contact button:hover {
+    background:white;
+    color: black;
+}
+
+#contact button.has-error {
+    background-color: #ff3b3b ;
+    color: #fff;
+}
+
+#contact button.moved {
+    transform: translateX(120px);
+}
+

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="UTF-8" />
+        <link rel="icon" href="./image/logo.png" />
+        <title>Movie App</title>
+        <!--! Bootstrap link -->
+        <link rel="stylesheet" href="./css/bootstrap.min.css" />
+        <!--! Icon link -->
+        <link rel="stylesheet" href="./css/all.min.css" />
+        <!--! CSS links -->
+        <link rel="stylesheet" href="./css/style.css" />
+        <link rel="stylesheet" href="./css/media.css" />
+    </head>
+
+    <body>
+        <!--?===================== Nav section ====================== -->
+        <section class="nav position-fixed top-0 start-0 bottom-0">
+            <div class="left-nav min-vh-100 d-flex flex-column justify-content-between py-4 px-4 navMove navMoveTime">
+                <ul class="text-white list-unstyled fw-light navLinks">
+                    <li class="navMoveMenu one">Now playing</li>
+                    <li class="navMoveMenu two">Popular</li>
+                    <li class="navMoveMenu three">Top Rated</li>
+                    <li class="navMoveMenu four">Trending</li>
+                    <li class="navMoveMenu five">Upcoming</li>
+                    <li class="navMoveMenu link"><a href="#contact" class="text-decoration-none ">Contact us</a></li>
+                </ul>
+                <div>
+                    <div class="text-white mx-2 my-3">
+                        <i class="fa-brands fa-facebook-f me-2"></i>
+                        <i class="fa-brands fa-twitter me-2"></i>
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h5 class="fw-light text-white-50 fs-6 my-2" >Copyright © 2022 All Rights Reserved. </h5>
+                    <h6 class="fw-light text-white-50 fs-6 my-2" >Created by <span class="text-danger fw-bold">Housam Ramadan</span></h6>
+                </div>
+            </div>
+            <div class="right-nav vh-100 d-flex flex-column justify-content-lg-between justify-content-center align-items-center py-4 navMove navMoveTime">
+                <img src="./image/logo.png" class="w-50" alt="logo">
+                <i class="fa-solid fa-align-justify fs-3 "></i>
+                <div class="d-flex flex-column">
+                    <i class="fa-solid fa-globe mb-2"></i>
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+            </div>
+        </section>
+        <!--?==================== Loading Screen ===================== -->
+    <div id="loading" class="loading-screen d-flex justify-content-center align-items-center">
+        <div class="spinner-border text-danger" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    </div>
+        <!--?====================     Search     ===================== -->
+        <section class="container d-flex justify-content-center">
+            <input type="search" class="form-control mt-5 w-50 bg-black rounded-5 border-3 text-white" placeholder="search">
+        </section>
+        <!--?===================== Main section ====================== -->
+        <section class="container object-fit-cover">
+            <div class="main row g-4 my-0 text-white px-5 mx-2">
+            </div>
+        </section>
+        <!--?=================== contact ssection ==================== --> 
+    <section id="contact" class="container text-white py-5 z-3">
+        <h2>Contact US</h2>
+        <form>
+        <div class="row mt-3 position-relative">
+            <div class="col-md-6 form-group p-2 position-relative">
+                <input type="text" required id="name" maxlength="37" class="form-control border-0 rounded-0 text-white border-bottom mt-4" placeholder="Enter Your Name">
+                <div class="error position-absolute start-0 top-100 m-1 text-danger fs-6 small mt-1"></div>
+            </div>
+            <div class="col-md-6 form-group p-2 position-relative">
+                <input type="email" required id="email" class="form-control border-0 rounded-0 text-white border-bottom mt-4" placeholder="Enter Your Email">
+                <div class="error position-absolute start-0 top-100 m-1 text-danger fs-6 small mt-1"></div>
+            </div>
+            <div class="col-md-6 form-group p-2 position-relative">
+                <input type="number" required id="phone" class="form-control border-0 rounded-0 text-white border-bottom mt-4" placeholder="Enter Your Phone">
+                <div class="error position-absolute start-0 top-100 m-1 text-danger fs-6 small mt-1"></div>
+            </div>
+            <div class="col-md-6 form-group p-2 position-relative">
+                <input type="number" required id="age" class="form-control border-0 rounded-0 text-white border-bottom mt-4" placeholder="Enter Your Age">
+                <div class="error position-absolute start-0 top-100 m-1 text-danger fs-6 small mt-1"></div>
+            </div>
+            <div class="col-md-6 form-group p-2 position-relative">
+                <input type="password" required id="password" class="form-control border-0 rounded-0 text-white border-bottom mt-4" placeholder="Enter Your Password">
+                <div class="error position-absolute start-0 top-100 m-1 text-danger fs-6 small mt-1"></div>
+            </div>
+            <div class="col-md-6 form-group p-2 position-relative">
+                <input type="password" required id="repassword" class="form-control border-0 rounded-0 text-white border-bottom mt-4" placeholder="ReEnter Password">
+                <div class="error position-absolute start-0 top-100 m-2 text-danger fs-6 small mt-1"></div>
+            </div>
+            <div class="col-md-12 mt-4">
+                <button class="btn rounded-2 my-3 px-3 py-2 fw-light">Submit</button>
+            </div>
+        </div>
+        </form>
+    </section>
+        
+        <!--! JS links -->
+        <script src="./js/bootstrap.bundle.min.js"></script>
+        <script src="./js/jquery-3.7.1.min.js"></script>
+        <script src="./js/index.js"></script>
+    </body>
+</html>
